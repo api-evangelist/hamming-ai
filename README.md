@@ -89,7 +89,37 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Hamming Ai Agentic Access](https://apis.io/agentic-access/hamming-ai/hamming-ai-agentic-access/)
+- [Hamming AI Agentic Access](https://apis.io/agentic-access/hamming-ai/hamming-ai-agentic-access/)
+
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [CallLogRequest](https://apis.io/schemas/hamming-ai/hamming-ai-call-log-request/)
+- [CreateDatasetRequest](https://apis.io/schemas/hamming-ai/hamming-ai-create-dataset-request/)
+- [CreateExperimentRequest](https://apis.io/schemas/hamming-ai/hamming-ai-create-experiment-request/)
+- [CreateLivekitRoomsRequest](https://apis.io/schemas/hamming-ai/hamming-ai-create-livekit-rooms-request/)
+- [CreateLivekitRoomsResponse](https://apis.io/schemas/hamming-ai/hamming-ai-create-livekit-rooms-response/)
+- [Dataset](https://apis.io/schemas/hamming-ai/hamming-ai-dataset/)
+- [DatasetWithItems](https://apis.io/schemas/hamming-ai/hamming-ai-dataset-with-items/)
+- [EndExperimentItemRequest](https://apis.io/schemas/hamming-ai/hamming-ai-end-experiment-item-request/)
+- [Experiment](https://apis.io/schemas/hamming-ai/hamming-ai-experiment/)
+- [ExperimentItem](https://apis.io/schemas/hamming-ai/hamming-ai-experiment-item/)
+- [IngestLogsRequest](https://apis.io/schemas/hamming-ai/hamming-ai-ingest-logs-request/)
+- [IngestTracesRequest](https://apis.io/schemas/hamming-ai/hamming-ai-ingest-traces-request/)
+- [Prompt](https://apis.io/schemas/hamming-ai/hamming-ai-prompt/)
+- [RegisterScoringFunctionsRequest](https://apis.io/schemas/hamming-ai/hamming-ai-register-scoring-functions-request/)
+- [RunVoiceAgentRequest](https://apis.io/schemas/hamming-ai/hamming-ai-run-voice-agent-request/)
+- [RunVoiceAgentResponse](https://apis.io/schemas/hamming-ai/hamming-ai-run-voice-agent-response/)
+- [StartExperimentItemRequest](https://apis.io/schemas/hamming-ai/hamming-ai-start-experiment-item-request/)
+- [UpdateExperimentRequest](https://apis.io/schemas/hamming-ai/hamming-ai-update-experiment-request/)
+- [VoiceCall](https://apis.io/schemas/hamming-ai/hamming-ai-voice-call/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hamming Ai Context](https://apis.io/jsonld/hamming-ai/hamming-ai-context/)
 
 #### Collections (7)
 
@@ -103,30 +133,37 @@ Postman and Open Collection request collections.
 - [Hamming AI REST Datasets Scoring API](https://apis.io/collections/hamming-ai/open-hamming-ai-scoring-api/)
 - [Hamming AI REST Datasets Voice Testing API](https://apis.io/collections/hamming-ai/open-hamming-ai-voice-testing-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hamming AI API Rules](https://apis.io/rules/hamming-ai/hamming-ai-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Hamming Ai Authentication](https://apis.io/security/hamming-ai/hamming-ai-authentication/)
-- [Hamming Ai Domain Security](https://apis.io/security/hamming-ai/hamming-ai-domain-security/)
+- [Hamming AI Authentication](https://apis.io/security/hamming-ai/hamming-ai-authentication/)
+- [Hamming AI Domain Security](https://apis.io/security/hamming-ai/hamming-ai-domain-security/)
+- [Hamming AI Vulnerability Disclosure](https://apis.io/security/hamming-ai/hamming-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Hamming Ai Plans Pricing](https://apis.io/plans/hamming-ai/hamming-ai-plans-pricing/)
+- [Hamming AI Plans Pricing](https://apis.io/plans/hamming-ai/hamming-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Hamming Ai Rate Limits](https://apis.io/rate-limits/hamming-ai/hamming-ai-rate-limits/)
+- [Hamming AI Rate Limits](https://apis.io/rate-limits/hamming-ai/hamming-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Hamming Ai Finops](https://apis.io/finops/hamming-ai/hamming-ai-finops/)
+- [Hamming AI Finops](https://apis.io/finops/hamming-ai/hamming-ai-finops/)
 
 ## Where to find this API
 
@@ -135,22 +172,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://hamming.ai/)
 - [Documentation](https://docs.hamming.ai)
 - [Blog](https://hamming.ai/blog)
+- [Terms of service](https://hamming.ai/terms)
+- [Privacy policy](https://hamming.ai/privacy)
 - [GitHub](https://github.com/HammingHQ)
+- [Status](https://status.hamming.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 23.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 25.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -173,8 +213,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hamming-ai/](https://apis.io/providers/hamming-ai/).
 
